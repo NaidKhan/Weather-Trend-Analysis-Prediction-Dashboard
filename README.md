@@ -146,6 +146,22 @@ The application includes four main navigation sections:
 2. **Compare Cities:** Compare weather trends across available cities.
 3. **Map:** Explore geographical weather information where coordinates are available.
 4. **Data / Export:** Inspect weather records and download combined datasets.
+## 📸 Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### Temperature Trends
+![Temperature Trends](screenshots/temperature-trends.png)
+
+### City Comparison
+![City Comparison](screenshots/city-comparison.png)
+
+### Weather Map
+![Weather Map](screenshots/weather-map.png)
+
+### Data Export
+![Data Export](screenshots/data-export.png)
 
 ## 📤 Exported Data
 
